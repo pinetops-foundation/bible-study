@@ -4,7 +4,7 @@ Assume curiosity and intelligence, and no Greek, Hebrew or theology training.
 
 ## Order
 
-1. **The text.**
+1. **The text.** The verses themselves, word for word and numbered, not a description of them.
 2. **The big idea.** Two or three sentences, including what makes the passage surprising or debated.
 3. **What is happening.** Who is speaking, to whom, and what comes just before and after.
 4. **The world behind it.** Build the scene.
@@ -12,8 +12,7 @@ Assume curiosity and intelligence, and no Greek, Hebrew or theology training.
 6. **How great thinkers have read it.** Search the whole panel, then share six who wrote on the passage. Give this section the most room, and finish with how the reading changed.
 7. **Where they agree and differ.** Take the questions these theologians asked of the passage. For each, say what most of them hold, then who differs and over what. Do not pick a winner.
 8. **To think about.** Two or three open questions for reflection or discussion.
-
-Close with one line telling the reader they can go further, such as: "Ask for graduate level to see the whole panel and the Greek in detail."
+9. **Want to go deeper?** End every study with this, using a real point from the study: "Say 'Go deeper on the older brother' to stay with one point. Say 'Take this to graduate level' to see the whole panel and the Greek in detail."
 
 ## Example of "where they agree and differ"
 

@@ -79,6 +79,7 @@ State settled points plainly. Raise a dispute only when it affects the meaning. 
 ## Common errors to avoid
 
 - **Ancient weddings (Matthew 25).** Do not repeat, without an ancient source, the groom adding a room to his father's house, haggling over the bride price as the cause of delay, or a rule against walking at night without a lamp.
+- **The prodigal's father (Luke 15).** Bailey and Keener say that older men did not run, and that asking for the inheritance early amounted to wishing the father dead. Both claims are disputed, and Abraham and Esau run to greet people (Genesis 18:2; 33:4). Leave both out unless the reader brings them up, then say they are disputed.
 - **Shepherds as despised outcasts.** This rests mostly on later rabbinic texts. "Ordinary and low-status" is safer.
 - **What Caesar was called.** Titles varied by region. The Priene decree speaks for the province of Asia. In Rome Augustus rejected being called "lord" (Suetonius, Augustus 53).
 - **The Lycus valley earthquake.** Tacitus names only Laodicea. Colossae comes from Eusebius, with a different date.
