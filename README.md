@@ -106,7 +106,7 @@ Either way, turn on web search, because the studies depend on it. Then start a n
 
 ## Privacy
 
-This plugin contains only written instructions. It has no code, needs no account beyond your AI assistant, and does not collect, store or send your data to the Pinetops Foundation. Your conversation is covered by the settings and terms of your own account with that assistant.
+This plugin contains only written instructions. It has no code, needs no account beyond your AI assistant, and does not collect, store or send your data to the Pinetops Foundation. Your conversation is covered by the settings and terms of your own account with that assistant. See the full [privacy policy](PRIVACY.md).
 
 To answer a question, the assistant uses its own web search and page reading to look up public pages. The ones the plugin names are Bible Hub, New Advent, CCEL, isidore.co, ntwrightpage.com, Gospel in Life, SermonIndex, Spurgeon Gems, godrules.net, Lectionary Central, the Wesley Center, Sefaria, LacusCurtius, Tyndale Bulletin, Themelios, JETS and Theology on the Web. It may open others that a search turns up. The Bible Gateway link is for you to click; the plugin does not use it as a source.
 
@@ -114,7 +114,7 @@ This plugin is not affiliated with or endorsed by those websites, any Bible publ
 
 ## Help and corrections
 
-Found a mistake or have a suggestion? Contact the Pinetops Foundation through [pinetops.org](https://www.pinetops.org).
+Found a mistake or have a suggestion? Write to the Pinetops Foundation at contact@pinetops.org.
 
 ## License
 

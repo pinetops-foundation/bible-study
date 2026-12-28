@@ -1,7 +1,7 @@
 {
   "name": "pinetops-bible-study-commentary",
   "displayName": "Bible Study & Commentary",
-  "version": "1.4.6",
+  "version": "1.4.7",
   "description": "Bible study, Bible commentary and sermon prep with sources you can check. Ask about any verse or passage to get the history behind it, the key Greek and Hebrew words, and how over a dozen Christian thinkers from Augustine to Aquinas, Luther, Calvin, Wesley, and Keller have read it. See where they agree, where they part ways, and why. Starts in plain English; ask for graduate level to go deeper.",
   "author": {
     "name": "Pinetops Foundation",
@@ -9,7 +9,10 @@
   },
   "homepage": "https://www.pinetops.org",
   "repository": "https://github.com/pinetops-foundation/bible-study",
-  "supportUrl": "https://www.pinetops.org",
+  "documentationUrl": "https://github.com/pinetops-foundation/bible-study#readme",
+  "supportUrl": "https://github.com/pinetops-foundation/bible-study#help-and-corrections",
+  "privacyPolicyUrl": "https://github.com/pinetops-foundation/bible-study/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/pinetops-foundation/bible-study/blob/main/LICENSE",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
