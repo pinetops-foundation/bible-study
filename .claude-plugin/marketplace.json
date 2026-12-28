@@ -1,0 +1,14 @@
+{
+  "name": "pinetops",
+  "description": "Free Bible study tools for Claude from the Pinetops Foundation.",
+  "owner": {
+    "name": "Pinetops Foundation",
+    "url": "https://www.pinetops.org"
+  },
+  "plugins": [
+    {
+      "name": "pinetops-bible-study-commentary",
+      "source": "./"
+    }
+  ]
+}
