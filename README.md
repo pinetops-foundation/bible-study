@@ -2,7 +2,7 @@
 
 **Read the Bible with two thousand years of its readers beside you.**
 
-Bible Study & Commentary is a free plugin for Claude from the Pinetops Foundation. Ask about any Bible verse, passage or chapter, and Claude builds you a study:
+Bible Study & Commentary is a free plugin for AI assistants from the Pinetops Foundation. It runs in Claude today. Ask about any Bible verse, passage or chapter, and it builds you a study:
 
 - **The text** comes first.
 - **The world behind it**: the customs, places and politics the first hearers took for granted, and how sure we can be of each.
@@ -31,14 +31,14 @@ A full study sets voices like these side by side, tells you what each writer was
 - Is there good evidence for the wedding customs people use to explain Matthew 25?
 - Analyze Romans 8:28 at graduate level
 
-## Why use it instead of just asking Claude?
+## Why use it instead of just asking an AI?
 
-Claude can already talk about the Bible. This plugin gives it a method:
+An AI assistant can already talk about the Bible. This plugin gives it a method:
 
-- **Sources you can check.** It tells Claude to name the scholar and the work behind each claim, link the page it read, and say plainly when it couldn't check something.
-- **Exact Scripture.** The full text of the Berean Standard Bible comes with the plugin, so Claude copies verses from it and doesn't rely on memory.
+- **Sources you can check.** It tells the assistant to name the scholar and the work behind each claim, link the page it read, and say plainly when it couldn't check something.
+- **Checked Scripture.** It tells the assistant to compare each passage it prints with the Berean Standard Bible online and correct any difference.
 - **Honest history.** It says how strong the evidence is for a custom or background story, including ones often heard in sermons.
-- **Room to think.** When theologians differ, you see who stands where and why, and Claude does not pick a winner.
+- **Room to think.** When theologians differ, you see who stands where and why, and you decide what to make of it.
 
 ## Which theologians does it use?
 
@@ -52,7 +52,7 @@ Seventeen, from Catholic, Orthodox and Protestant traditions, chosen for their i
 | 1700s and 1800s | John Wesley, Charles Spurgeon |
 | Modern | Karl Barth, N. T. Wright, Tim Keller |
 
-A standard study shares up to six who wrote on your passage, so the voices change from one passage to the next. Graduate level covers the whole panel. If few of them wrote on your passage, Claude will offer to look at other scholars, and you can ask for anyone by name.
+A standard study shares up to six who wrote on your passage, so the voices change from one passage to the next. Graduate level covers the whole panel. If few of them wrote on your passage, it will offer to look at other scholars, and you can ask for anyone by name.
 
 ## What's inside
 
@@ -70,22 +70,22 @@ You can ask for a full study or just one piece of it.
 You start at college level, in plain English.
 
 - To go deeper on one point, say so: "Go deeper on the elder brother."
-- To move the whole study up, say "Take this to graduate level." Claude adds the Greek or Hebrew in detail, a full entry for each theologian and the scholarly debates.
+- To move the whole study up, say "Take this to graduate level." That adds the Greek or Hebrew in detail, a full entry for each theologian and the scholarly debates.
 - To come back, say "Back to college level." A new chat starts at college level too.
 
 ## Common questions
 
-**Is it free?** Yes. There are no ads and nothing extra to sign up for beyond your Claude account. The Pinetops Foundation gives it away under the MIT license.
+**Is it free?** Yes. There are no ads and nothing extra to sign up for beyond your AI assistant. The Pinetops Foundation gives it away under the MIT license.
 
 **Which Bible translation does it use?** The Berean Standard Bible, a readable modern translation in the public domain. Each passage also has a link to Bible Gateway, where you can read it in your own translation.
 
 **Is it Catholic, Orthodox or Protestant?** It draws on all three, described so that their own members would recognize them. For Bible scholarship it uses only historically orthodox scholars. Background explains the text and does not overrule it. It does not assume your church tradition, or that you are religious.
 
-**Can I use it to prepare a sermon or lead a small group?** Yes. Tell Claude what you're preparing. Each full study ends with open questions for reflection or discussion.
+**Can I use it to prepare a sermon or lead a small group?** Yes. Say what you're preparing. Each full study ends with open questions for reflection or discussion.
 
-**Can I trust AI for Bible study?** Use it as a study aid. Claude can make mistakes, so look for the places it marks as not checked, and open the source before you quote it. It does not replace a pastor, a teacher or reading the passage yourself.
+**Can I trust AI for Bible study?** Use it as a study aid. AI can make mistakes, so look for the places it marks as not checked, and open the source before you quote it. It does not replace a pastor, a teacher or reading the passage yourself.
 
-**How long does a study take?** A full study takes several minutes, because Claude looks through many sources first. Ask for "the short version" if you prefer.
+**How long does a study take?** A full study takes several minutes, because it looks through many sources first. Ask for "the short version" if you prefer.
 
 ## Add it to Claude
 
@@ -95,20 +95,20 @@ If you found this in Claude's plugin directory, click **Add**. To use the ZIP fi
 2. Click **Plugins** in the sidebar, then **Add**, then **Upload plugin**.
 3. Choose the ZIP file. Do not unzip it first.
 
-Either way, turn on web search, because the studies depend on it. Then start a new chat and try a question above. If Claude does not seem to use it, type / in the message box and pick one of its skills.
+Either way, turn on web search, because the studies depend on it. Then start a new chat and try a question above. If Claude does not seem to use the plugin, type / in the message box and pick one of its skills.
 
 ## If something goes wrong
 
 - **The answer has no links.** Turn on web search, then ask again.
-- **Claude answers without using the plugin.** Type / in the message box and pick passage-study.
+- **You get an answer that ignores the plugin.** In Claude, type / in the message box and pick passage-study.
 - **The answer is too long or too technical.** Ask for "the short version" or say "back to college level."
-- **A source won't open.** Claude will say so and mark the claim as not checked.
+- **A source won't open.** The study should say so and mark the claim as not checked.
 
 ## Privacy
 
-This plugin contains only written instructions. It has no code, needs no account beyond Claude, and does not collect, store or send your data to the Pinetops Foundation. Your conversation is covered by your own Claude account's settings and terms.
+This plugin contains only written instructions. It has no code, needs no account beyond your AI assistant, and does not collect, store or send your data to the Pinetops Foundation. Your conversation is covered by the settings and terms of your own account with that assistant.
 
-To answer a question, Claude uses its own web search and page reading to look up public pages. The ones the plugin names are Bible Hub, New Advent, CCEL, isidore.co, ntwrightpage.com, Gospel in Life, SermonIndex, Spurgeon Gems, godrules.net, Lectionary Central, the Wesley Center, Sefaria, LacusCurtius, Tyndale Bulletin, Themelios, JETS and Theology on the Web. It may open others that a search turns up. The Bible Gateway link is for you to click; Claude does not read it as a source.
+To answer a question, the assistant uses its own web search and page reading to look up public pages. The ones the plugin names are Bible Hub, New Advent, CCEL, isidore.co, ntwrightpage.com, Gospel in Life, SermonIndex, Spurgeon Gems, godrules.net, Lectionary Central, the Wesley Center, Sefaria, LacusCurtius, Tyndale Bulletin, Themelios, JETS and Theology on the Web. It may open others that a search turns up. The Bible Gateway link is for you to click; the plugin does not use it as a source.
 
 This plugin is not affiliated with or endorsed by those websites, any Bible publisher or any theologian named in it.
 

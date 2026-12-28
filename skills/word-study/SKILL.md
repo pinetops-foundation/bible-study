@@ -24,7 +24,7 @@ Then read one guide and follow it: `references/college.md` or `references/gradua
 
 ## Give the verse first
 
-Unless the passage is already printed above, open with the verse: the Berean Standard Bible, copied from `../passage-study/references/bsb/`. Never type it from memory, and do not open or quote the ESV or NIV.
+Unless the passage is already printed above, open with the verse: the Berean Standard Bible, written out and then checked word for word against the chapter on Bible Hub, such as `https://biblehub.com/bsb/james/4.htm`. Do not open or quote the ESV or NIV.
 
 ## Check the word
 

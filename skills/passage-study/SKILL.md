@@ -31,7 +31,7 @@ Then read one guide and follow it: `references/college.md` or `references/gradua
 
 ## Open with the text
 
-Print the passage first, with verse numbers, so the reader can refer back to it. Use the Berean Standard Bible and mark it (BSB). The full text is in `references/bsb/`, one file per book and one verse per line, so search the book's file for the lines you need, such as `4:13` in `james.txt`. Never type a verse from memory. Print up to about ten verses in full. For a longer passage, print the key verses and link the rest. Under it, link the passage on Bible Gateway so readers can see it in their own translation. Do not open or quote the ESV or NIV.
+Print the passage first, with verse numbers, so the reader can refer back to it. Use the Berean Standard Bible and mark it (BSB). Write out the verses, then check them: open the chapter on Bible Hub, such as `https://biblehub.com/bsb/james/4.htm`, give the page reader your draft, and ask it to list every word that differs from the page. Print the corrected text. If the page cannot be opened, mark the passage "(not checked)". Print up to about ten verses in full. For a longer passage, print the key verses and link the rest. Under it, link the passage on Bible Gateway so readers can see it in their own translation. Do not open or quote the ESV or NIV.
 
 ## Sections
 

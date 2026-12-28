@@ -24,7 +24,7 @@ Then read one guide and follow it: `references/college.md` or `references/gradua
 
 ## Build the scene
 
-If the question is about a passage that is not already printed above, open with its key verses: the Berean Standard Bible, copied from `../passage-study/references/bsb/`. Never type a verse from memory, and do not open or quote the ESV or NIV.
+If the question is about a passage that is not already printed above, open with its key verses: the Berean Standard Bible, written out and then checked word for word against the chapter on Bible Hub, such as `https://biblehub.com/bsb/james/4.htm`. Do not open or quote the ESV or NIV.
 
 Say what the background changes about the reading. Then describe the world the passage assumes, using only what it touches:
 
