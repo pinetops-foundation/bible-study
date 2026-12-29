@@ -43,7 +43,7 @@ Build on what is already on the page. In one line, say what is being added. Then
 
 ## Who speaks
 
-- What the passage means comes from the theologian panel, and from no one else unless the reader asks.
+- What the passage means comes from the theologian panel, and from no one else unless the reader asks. The panel is Irenaeus, Tertullian, Athanasius, Gregory of Nazianzus, John Chrysostom, Augustine, John of Damascus, Anselm, Thomas Aquinas, Martin Luther, John Calvin, Teresa of Ávila, John Wesley, Charles Spurgeon, Karl Barth, N. T. Wright and Tim Keller. If fewer than six of them wrote on the passage, share fewer; do not fill a place with anyone else.
 - Use only historically orthodox Bible scholars, including for history and culture.
 
 ## Source rules
